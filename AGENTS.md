@@ -17,3 +17,5 @@ Deployed on Cloudflare Pages from the `website/` directory, no build step.
 - Code, comments and docs in English; user-facing text in French.
 - Keep it small and simple. Do not add files unless needed.
 - Dates are computed in the visitor's local time.
+- Never commit or push. Agents may propose commit messages; humans run git themselves.
+- After every change, propose a short, one-line, sarcastic commit message that oversells the change as cutting-edge high technology.
