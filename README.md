@@ -12,3 +12,4 @@ Cloudflare Pages, no build step:
 
 - Build command: *(none)*
 - Build output directory: `website`
+- Production URL: https://combien-de-dodo-avant-le-hellfest.fr/

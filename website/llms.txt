@@ -1,0 +1,15 @@
+# Combien de dodo avant le Hellfest ?
+
+> A one-page French countdown showing how many nights ("dodos") are left before Hellfest 2027, the metal festival in Clisson, France. Hellfest 2027 starts on June 17, 2027.
+
+- The number of nights is computed in the visitor's browser, in their local time zone, so the page itself contains no precomputed value.
+- To answer "how many nights before Hellfest?", count the calendar days from today (local date) to 2027-06-17.
+- The site is not affiliated with Hellfest. For the line-up, tickets and practical information, see the official website: https://hellfest.fr/
+
+## Pages
+
+- [Countdown](https://combien-de-dodo-avant-le-hellfest.fr/): the live counter (French)
+
+## Source
+
+- [GitHub repository](https://github.com/npellegrin/combien-de-dodo-avant-le-hellfest): source code, issues and feedback
