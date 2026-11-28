@@ -1,5 +1,6 @@
 # Everyone is welcome: search engines and AI agents alike.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://combien-de-dodo-avant-le-hellfest.fr/sitemap.xml
