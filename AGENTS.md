@@ -10,7 +10,7 @@ Deployed on Cloudflare Pages from the `website/` directory, no build step.
 - `website/index.html` — markup (French UI text)
 - `website/style.css` — styles
 - `website/script.js` — countdown logic; the target date is the `HELLFEST` constant
-- `website/robots.txt`, `sitemap.xml`, `llms.txt`, `.well-known/ai-catalog.json`, `og.png` — SEO / AI agents; the date and domain are hardcoded there too
+- `website/robots.txt`, `sitemap.xml`, `llms.txt`, `.well-known/ard.json`, `og.png` — SEO / AI agents; the date and domain are hardcoded there too
 
 ## Rules
 

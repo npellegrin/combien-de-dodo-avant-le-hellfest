@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:combien-de-dodo-avant-le-hellfest.fr:llms-txt",
+      "displayName": "Combien de dodo avant le Hellfest ?",
+      "type": "text/markdown",
+      "url": "https://combien-de-dodo-avant-le-hellfest.fr/llms.txt",
+      "description": "Plain-language guide for AI agents: what the site does and how to count the nights left before Hellfest 2027 (June 17, 2027, Clisson, France).",
+      "tags": ["hellfest", "countdown", "llms.txt"],
+      "representativeQueries": [
+        "combien de dodos avant le Hellfest ?",
+        "how many nights until Hellfest 2027?",
+        "quand commence le Hellfest 2027 ?"
+      ]
+    }
+  ]
+}
